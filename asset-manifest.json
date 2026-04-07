@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.js": "/shopsmart/static/js/main.a5092072.js",
+    "main.js": "/shopsmart/static/js/main.d9a6b015.js",
     "index.html": "/shopsmart/index.html",
-    "main.a5092072.js.map": "/shopsmart/static/js/main.a5092072.js.map"
+    "main.d9a6b015.js.map": "/shopsmart/static/js/main.d9a6b015.js.map"
   },
   "entrypoints": [
-    "static/js/main.a5092072.js"
+    "static/js/main.d9a6b015.js"
   ]
 }
